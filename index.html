@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mackenzie Clark</title>
+<meta name="description" content="Mackenzie Clark, product manager with a background in UX design and solutions engineering.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&display=swap" rel="stylesheet">
+<script>
+  // Apply a saved theme before the page paints.
+  try {
+    var saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+  } catch (e) {}
+</script>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --text: #111827;
+    --soft: #576272;
+    --button: #f3f4f6;
+    --button-hover: #e5e7eb;
+    --line: rgba(17, 24, 39, 0.25);
+    --ring: rgba(107, 114, 128, 0.35);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #111827;
+      --text: #f3f4f6;
+      --soft: #9ca3af;
+      --button: #1f2937;
+      --button-hover: #374151;
+      --line: rgba(243, 244, 246, 0.3);
+      --ring: rgba(156, 163, 175, 0.3);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #111827;
+    --text: #f3f4f6;
+    --soft: #9ca3af;
+    --button: #1f2937;
+    --button-hover: #374151;
+    --line: rgba(243, 244, 246, 0.3);
+    --ring: rgba(156, 163, 175, 0.3);
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 1rem/1.5 Arial, Helvetica, sans-serif;
+    overflow-wrap: break-word;
+  }
+  .page { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1rem 3rem; }
+
+  h1, h2, h3, p, ul { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  h1, h2 { font-family: "DM Serif Text", Georgia, "Times New Roman", serif; font-weight: 400; }
+  h1 { margin-top: 0.5rem; font-size: 2.5rem; line-height: 1.2; text-align: center; }
+  h2 { margin-bottom: 1rem; font-size: 1.5rem; line-height: 1.2; }
+  h3 { font-size: 1rem; font-weight: 700; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+  svg { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  .photo { width: 8.625rem; height: 8.625rem; margin: 0 auto; padding: 5px; border-radius: 50%; background: var(--ring); }
+  .photo div { width: 100%; height: 100%; overflow: hidden; border-radius: 50%; }
+  .photo img { display: block; width: 115%; max-width: none; height: auto; }
+
+  .icons { display: flex; justify-content: center; gap: 0.75rem; margin-top: 1rem; }
+  .round { display: grid; place-items: center; flex: none; width: 2.5rem; height: 2.5rem; border: 0; border-radius: 50%; background: var(--button); color: var(--text); }
+  a.round:hover, button.round:hover { background: var(--button-hover); }
+  button.round { position: absolute; top: 0.75rem; right: 0.75rem; cursor: pointer; }
+  button.round[hidden] { display: none; }
+  .sun { display: none; }
+  .is-dark .sun { display: block; }
+  .is-dark .moon { display: none; }
+
+  .intro { margin-top: 3rem; line-height: 1.625; }
+  section { margin-top: 3rem; }
+  .list > li + li { margin-top: 1.5rem; }
+  .points, .desc { color: var(--soft); }
+  .points { margin-top: 0.25rem; padding-left: 1.125rem; list-style: disc; }
+  .points li + li { margin-top: 0.25rem; }
+
+  .resource { display: flex; align-items: center; justify-content: space-between; gap: 1rem; text-decoration: none; }
+  .resource > span:first-child { min-width: 0; }
+  .name, .desc { display: block; }
+  .name { width: fit-content; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; }
+  .resource:hover .name { text-decoration-color: currentColor; }
+  .resource:hover .round { background: var(--button-hover); }
+
+  .print-only { display: none; }
+
+  @page { size: letter; margin: 0.5in 0.6in; }
+  @media print {
+    :root, :root[data-theme="dark"], :root:not([data-theme="light"]) {
+      color-scheme: light;
+      --bg: #fff;
+      --text: #000;
+      --soft: #444;
+      --button-hover: #ccc;
+      --ring: #ddd;
+    }
+    body { font-size: 10pt; line-height: 1.35; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .page { max-width: none; padding: 0; }
+    .photo { width: 0.85in; height: 0.85in; padding: 3px; }
+    h1 { margin-top: 4pt; font-size: 20pt; }
+    h2 { margin-bottom: 6pt; font-size: 13pt; break-after: avoid; }
+    h3 { font-size: 10pt; font-weight: 700; break-after: avoid; }
+    .icons, button.round, .resources { display: none; }
+    .print-only { display: block; }
+    .contact { margin-top: 2pt; text-align: center; }
+    .intro { margin-top: 10pt; line-height: 1.35; }
+    section { margin-top: 11pt; }
+    .list > li + li { margin-top: 6pt; }
+    .points { margin-top: 2pt; }
+    .points li + li { margin-top: 1pt; }
+    li { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<button type="button" class="round" id="theme" hidden>
+  <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+  <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+
+<div class="page">
+
+<header>
+  <div class="photo"><div><img src="data:image/jpeg;base64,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" width="200" height="200" alt="Portrait of Mackenzie Clark smiling"></div></div>
+  <h1>Mackenzie Clark</h1>
+  <ul class="icons">
+    <li><a class="round" href="mailto:mclarkdesign@outlook.com" aria-label="Email Mackenzie">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+    </a></li>
+    <li><a class="round" href="https://www.linkedin.com/in/mackenzieraeclark/" aria-label="LinkedIn profile">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v6M8 7.5v.01M12 17v-6M12 13.5c0-1.5 1-2.5 2.25-2.5S16.5 12 16.5 13.5V17"/></svg>
+    </a></li>
+  </ul>
+  <p class="print-only contact">mclarkdesign@outlook.com | linkedin.com/in/mackenzieraeclark</p>
+</header>
+
+<main>
+  <p class="intro">I’m Mackenzie, a product manager with 5+ years in B2B SaaS across product, integrations, customer onboarding and success, with a background in UX design and solutions engineering. I take ownership of new and unclear problems, connect engineering, sales and customer teams, and pair AI tools with careful judgment about what moves forward.</p>
+  <section aria-labelledby="work-h">
+    <h2 id="work-h">Experience</h2>
+    <ul class="list">
+      <li>
+        <h3>Product</h3>
+        <ul class="points">
+          <li>Planned the roadmap and prioritized the backlog with impact-effort and RICE scoring, weighing customer impact, revenue and engineering capacity.</li>
+          <li>Led discovery through client calls, survey follow-ups, in-app feedback and stakeholder meetings.</li>
+          <li>Took a product enhancement from user feedback through launch, early-user onboarding and adoption tracking.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Design</h3>
+        <ul class="points">
+          <li>Led feature design from concept to engineering handoff, taking Figma work from wireframes to prototypes with UX copy.</li>
+          <li>Ran user interviews, surveys and usability testing to shape user journeys and product requirements.</li>
+          <li>Maintained design systems, style guides and component documentation for engineers.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Solutions</h3>
+        <ul class="points">
+          <li>Surfaced product gaps and priorities at music and winter sports trade shows via client check-ins and sales conversations.</li>
+          <li>Partnered with Sales from sales calls through technical reviews and statements of work.</li>
+          <li>Built demo environments and a feature-by-feature demo library used in presales.</li>
+          <li>Delivered client and technical demos and wrote technical documentation for prospective clients.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Integrations</h3>
+        <ul class="points">
+          <li>Handled sFTP and EDI work, from requirements and data models to technical scoping.</li>
+          <li>Architected integration workflows and flow diagrams for e-commerce plugins and point-of-sale connectors.</li>
+          <li>Directed engineers during integration builds, holding delivery to the agreed requirements.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Product Implementation</h3>
+        <ul class="points">
+          <li>Onboarded brand clients, configuring storefronts, fulfillment and pricing and resolving escalations.</li>
+          <li>Customized HTML and CSS on client sites across Shopify, BigCommerce, Wix and other content platforms.</li>
+          <li>Defined a repeatable onboarding process with Customer Success, backed by a playbook and platform setup guides.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Engineering</h3>
+        <ul class="points">
+          <li>Contributed React and Angular front-end development and assessed technical feasibility.</li>
+          <li>Performed product, engineering and UX quality assurance, signing off Jira tickets against requirements.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section class="resources" aria-labelledby="resources-h">
+    <h2 id="resources-h">Resources</h2>
+    <ul class="list">
+      <li>
+        <a class="resource" href="https://www.linkedin.com/in/mackenzieraeclark/">
+          <span><span class="name">LinkedIn</span><span class="desc">Experience and profile</span></span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="resource" href="Mackenzie-Clark-Resume.pdf" download>
+          <span><span class="name">Download resume</span><span class="desc">PDF, one page</span></span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+</main>
+
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var button = document.getElementById("theme");
+  var system = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function isDark() {
+    return root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
+  }
+  function label() {
+    button.classList.toggle("is-dark", isDark());
+    button.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme");
+  }
+
+  button.addEventListener("click", function () {
+    root.dataset.theme = isDark() ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    label();
+  });
+  system.addEventListener("change", label);
+  label();
+  button.hidden = false;
+})();
+</script>
+</body>
+</html>
