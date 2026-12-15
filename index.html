@@ -116,6 +116,12 @@
   .resource:hover .name { text-decoration-color: currentColor; }
   .resource:hover .round { background: var(--button-hover); }
 
+  .list > li.all { margin-top: 2.5rem; }
+  .all-link { padding: 0.5rem 0.5rem 0.5rem 1.25rem; border: 1px solid var(--chip-border); border-radius: 999px; }
+  .all-link .name { font-weight: 600; text-decoration: none; }
+  .all-link:hover { background: var(--button); }
+  .all-link:hover .round { background: var(--bg); }
+
   .print-only { display: none; }
 
   @page { size: letter; margin: 0.5in 0.6in; }
@@ -178,6 +184,30 @@
 
 <main>
   <p class="intro">I&rsquo;m Mackenzie, a product manager with 5+ years in E-Commerce SaaS and a background in UX. I specialize in translating stakeholder requirements and engineering constraints into human-centered designs through cross-functional collaboration and rapid prototyping.</p>
+
+  <section class="resources" aria-labelledby="portfolio-h">
+    <h2 id="portfolio-h">Portfolio</h2>
+    <ul class="list">
+      <li>
+        <a class="resource" href="portfolio/#component-library">
+          <span><span class="name">Component Library</span><span class="desc">Case Study</span></span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="resource" href="portfolio/#ambassador-crm">
+          <span><span class="name">Ambassador Relationship Management</span><span class="desc">Case Study</span></span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </li>
+      <li class="all">
+        <a class="resource all-link" href="portfolio/">
+          <span class="name">View All</span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </li>
+    </ul>
+  </section>
 
   <section aria-labelledby="work-h">
     <h2 id="work-h">Experience</h2>
@@ -264,6 +294,12 @@
       <li>
         <a class="resource" href="https://www.linkedin.com/in/mackenzieraeclark/">
           <span><span class="name">LinkedIn</span><span class="desc">Let’s Connect</span></span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="resource" href="https://www.behance.net/mackenzieclark2">
+          <span><span class="name">Behance</span><span class="desc">View My Work</span></span>
           <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
         </a>
       </li>
