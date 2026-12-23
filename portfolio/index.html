@@ -151,10 +151,12 @@
   .cta .round { transition: transform 0.35s ease, background 0.2s ease, color 0.2s ease; }
   .work:hover .cta .round, .work:focus-visible .cta .round { background: var(--text); color: var(--bg); transform: rotate(45deg); }
 
+  /* Wish List gets a red accent. */
+  .festive .cta .round, .work.festive:hover .cta .round, .work.festive:focus-visible .cta .round { border-color: transparent; background: #c8202f; color: #fff; }
+
   /* Upcoming slots stay one quiet line until they have a cover. */
   .work.soon { display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem 0; }
   .work.soon .work-title { margin: 0; flex: 1; font-size: clamp(1.25rem, 2.4vw, 1.625rem); color: var(--soft); }
-  .pill { flex: none; padding: 0.25rem 0.75rem; border: 1px solid var(--chip-border); border-radius: 999px; background: var(--button); font-size: 0.75rem; }
 
   /* The full list keeps the Resources format, left-aligned under Selected Works. */
   .page.wide { max-width: 68rem; padding-left: 1.5rem; padding-right: 1.5rem; }
@@ -222,10 +224,38 @@
   </div>
   <ol class="works-list">
     <li>
-      <a class="work" href="../flor/">
-        <span class="work-media"><img src="img/flor.jpg" width="1232" height="963" alt="Collage of studio portraits in a cream lace dress and an amber flor bottle"></span>
+      <a class="work festive" href="https://github.com/mackenzieraeclark/wishlist">
+        <span class="work-media"><img src="img/wishlist.jpg" width="1232" height="963" alt="Three phone screens from the Wish List app showing gift lists, under a fir garland with lights and ornaments, with a red bow and snow"></span>
         <span class="work-body">
           <span class="mono">/01</span>
+          <span class="work-title">Wish List</span>
+          <span class="work-desc">A mobile app in development for keeping running lists for holidays, birthdays, weddings, showers and more, and sharing them with the people you cherish most. Save products from any brand, send one link, and see what has been bought.</span>
+          <dl class="meta">
+            <div><dt class="mono">Year</dt><dd>2026</dd></div>
+            <div><dt class="mono">Role</dt><dd>Product Manager, Product Designer</dd></div>
+            <div><dt class="mono">Scope</dt><dd>Product Strategy, Mobile App Design, iOS and Android</dd></div>
+          </dl>
+          <span class="cta">View on GitHub <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <div class="work soon">
+        <span class="mono">/02</span>
+        <span class="work-title">Component Library</span>
+      </div>
+    </li>
+    <li>
+      <div class="work soon">
+        <span class="mono">/03</span>
+        <span class="work-title">Roadmap Prioritization</span>
+      </div>
+    </li>
+    <li>
+      <a class="work" href="../flor/">
+        <span class="work-media"><img src="img/flor.jpg" width="1232" height="963" alt="Collage of studio portraits in a cream lace dress and an amber flor bottle" loading="lazy"></span>
+        <span class="work-body">
+          <span class="mono">/04</span>
           <span class="work-title">Flor</span>
           <span class="work-desc">An imagined fragrance campaign. Studio photography and creative direction, with product images made using generative AI.</span>
           <dl class="meta">
@@ -241,7 +271,7 @@
       <a class="work" href="../indigo-electric/">
         <span class="work-media"><img src="img/indigo-electric.jpg" width="1232" height="963" alt="Back view of a model with long hair in a bold multicolor patterned vintage jacket" loading="lazy"></span>
         <span class="work-body">
-          <span class="mono">/02</span>
+          <span class="mono">/05</span>
           <span class="work-title">Indigo Electric</span>
           <span class="work-desc">A thrifted and curated vintage shop. All styling and photography, plus a social media study run in Sprout Social.</span>
           <dl class="meta">
@@ -254,18 +284,20 @@
       </a>
     </li>
     <li>
-      <div class="work soon">
-        <span class="mono">/03</span>
-        <span class="work-title">Component Library</span>
-        <span class="pill">Coming soon</span>
-      </div>
-    </li>
-    <li>
-      <div class="work soon">
-        <span class="mono">/04</span>
-        <span class="work-title">Ambassador Relationship Management</span>
-        <span class="pill">Coming soon</span>
-      </div>
+      <a class="work" href="../thecheetsheet/">
+        <span class="work-media"><img src="img/thecheetsheet.jpg" width="1232" height="963" alt="A cluttered sign-up form marked Don't beside a clean sign-up form marked Do, on a cobalt blue background" loading="lazy"></span>
+        <span class="work-body">
+          <span class="mono">/06</span>
+          <span class="work-title">The Cheet Sheet</span>
+          <span class="work-desc">Do's and don'ts of interface design, shown live. Thirteen cheat sheets with 78 rules, each played out as a tiny animated interface, the wrong way next to the right way.</span>
+          <dl class="meta">
+            <div><dt class="mono">Year</dt><dd>2026</dd></div>
+            <div><dt class="mono">Role</dt><dd>Product Designer, Front-end Developer</dd></div>
+            <div><dt class="mono">Scope</dt><dd>UI Design, Interaction Design, Accessibility</dd></div>
+          </dl>
+          <span class="cta">View the cheat sheets <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+        </span>
+      </a>
     </li>
   </ol>
 </section>
@@ -274,6 +306,18 @@
   <section class="all" aria-labelledby="portfolio-h">
     <h2 id="portfolio-h">All Projects</h2>
     <ul class="list">
+      <li id="wishlist">
+        <a class="resource" href="https://github.com/mackenzieraeclark/wishlist">
+          <span><span class="name">Wish List</span><span class="desc">Mobile App</span></span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </li>
+      <li id="component-library">
+        <a class="resource" href="#component-library">
+          <span><span class="name">Component Library</span><span class="desc">Case Study</span></span>
+          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </li>
       <li id="flor">
         <a class="resource" href="../flor/">
           <span><span class="name">Flor</span><span class="desc">Case Study</span></span>
@@ -286,15 +330,9 @@
           <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
         </a>
       </li>
-      <li id="component-library">
-        <a class="resource" href="#component-library">
-          <span><span class="name">Component Library</span><span class="desc">Case Study</span></span>
-          <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </li>
-      <li id="ambassador-crm">
-        <a class="resource" href="#ambassador-crm">
-          <span><span class="name">Ambassador Relationship Management</span><span class="desc">Case Study</span></span>
+      <li id="thecheetsheet">
+        <a class="resource" href="../thecheetsheet/">
+          <span><span class="name">The Cheet Sheet</span><span class="desc">UI Do's and Don'ts</span></span>
           <span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
         </a>
       </li>
